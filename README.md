@@ -12,45 +12,39 @@
 </div>
 <div align="center">
     <h3><code>Languages & Frameworks</code></h3>
-    <img src="https://medeiros.it/images/skills/python.svg" height="44" alt="Python" title="Python">&nbsp;
-    <img src="https://medeiros.it/images/skills/java.svg" height="44" alt="Java" title="Java">&nbsp;
-    <img src="https://medeiros.it/images/skills/typescript.svg" height="44" alt="TypeScript" title="TypeScript">&nbsp;
-    <img src="https://medeiros.it/images/skills/bash.svg" height="44" alt="Bash" title="Bash">&nbsp;
-    <img src="https://medeiros.it/images/skills/spring-boot.svg" height="44" alt="Spring Boot" title="Spring Boot">&nbsp;
-    <img src="https://medeiros.it/images/skills/fastapi.svg" height="44" alt="FastAPI" title="FastAPI">&nbsp;
-    <img src="https://medeiros.it/images/skills/fastmcp.svg" height="44" alt="FastMCP" title="FastMCP">&nbsp;
-    <img src="https://medeiros.it/images/skills/react.svg" height="44" alt="React" title="React">&nbsp;
-    <img src="https://medeiros.it/images/skills/angular.svg" height="44" alt="Angular" title="Angular">&nbsp;
-    <img src="https://medeiros.it/images/skills/tailwind.svg" height="44" alt="Tailwind CSS" title="Tailwind CSS">
+    <img src="https://medeiros.it/images/skills/java.svg" width="44" height="44" alt="Java" title="Java">&nbsp;
+    <img src="https://medeiros.it/images/skills/typescript.svg" width="44" height="44" alt="TypeScript" title="TypeScript">&nbsp;
+    <img src="https://medeiros.it/images/skills/python.svg" width="44" height="44" alt="Python" title="Python">&nbsp;
+    <img src="https://medeiros.it/images/skills/bash.svg" width="44" height="44" alt="Bash" title="Bash">&nbsp;
+    <img src="https://medeiros.it/images/skills/spring-boot.svg" width="44" height="44" alt="Spring Boot" title="Spring Boot">&nbsp;
+    <img src="https://medeiros.it/images/skills/fastapi.svg" width="44" height="44" alt="FastAPI" title="FastAPI">&nbsp;
+    <img src="https://medeiros.it/images/skills/react.svg" width="44" height="44" alt="React" title="React">&nbsp;
+    <img src="https://medeiros.it/images/skills/angular.svg" width="44" height="44" alt="Angular" title="Angular">&nbsp;
+    <img src="https://medeiros.it/images/skills/tailwind.svg" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS">
     <h3><code>Data & AI</code></h3>
-    <img src="https://medeiros.it/images/skills/postgres.svg" height="44" alt="Postgres" title="Postgres">&nbsp;
-    <img src="https://medeiros.it/images/skills/mysql.svg" height="44" alt="MySQL" title="MySQL">&nbsp;
-    <img src="https://medeiros.it/images/skills/redis.svg" height="44" alt="Redis" title="Redis">&nbsp;
-    <img src="https://medeiros.it/images/skills/duckdb.svg" height="44" alt="DuckDB" title="DuckDB">&nbsp;
-    <img src="https://medeiros.it/images/skills/pinecone.svg" height="44" alt="Pinecone" title="Pinecone">&nbsp;
-    <img src="https://medeiros.it/images/skills/bigquery.svg" height="44" alt="BigQuery" title="BigQuery">&nbsp;
-    <img src="https://medeiros.it/images/skills/redshift.svg" height="44" alt="Amazon Redshift" title="Amazon Redshift">&nbsp;
-    <img src="https://medeiros.it/images/skills/athena.svg" height="44" alt="Amazon Athena" title="Amazon Athena">&nbsp;
-    <img src="https://medeiros.it/images/skills/iceberg.svg" height="44" alt="Apache Iceberg" title="Apache Iceberg">
-    <br>
-    <img src="https://medeiros.it/images/skills/spark.svg" height="44" alt="Apache Spark" title="Apache Spark">&nbsp;
-    <img src="https://medeiros.it/images/skills/flink.svg" height="44" alt="Apache Flink" title="Apache Flink">&nbsp;
-    <img src="https://medeiros.it/images/skills/pytorch.svg" height="44" alt="PyTorch" title="PyTorch">&nbsp;
-    <img src="https://medeiros.it/images/skills/scikit-learn.svg" height="44" alt="scikit-learn" title="scikit-learn">&nbsp;
-    <img src="https://medeiros.it/images/skills/langchain.svg" height="44" alt="LangChain" title="LangChain">&nbsp;
-    <img src="https://medeiros.it/images/skills/bedrock.svg" height="44" alt="Bedrock" title="Bedrock">&nbsp;
-    <img src="https://medeiros.it/images/skills/pandas.svg" height="44" alt="Pandas" title="Pandas">&nbsp;
-    <img src="https://medeiros.it/images/skills/numpy.svg" height="44" alt="NumPy" title="NumPy">
+    <img src="https://medeiros.it/images/skills/bigquery.svg" width="44" height="44" alt="BigQuery" title="BigQuery">&nbsp;
+    <img src="https://medeiros.it/images/skills/athena.svg" width="44" height="44" alt="Amazon Athena" title="Amazon Athena">&nbsp;
+    <img src="https://medeiros.it/images/skills/iceberg.svg" width="44" height="44" alt="Apache Iceberg" title="Apache Iceberg">
+    <img src="https://medeiros.it/images/skills/postgres.svg" width="44" height="44" alt="Postgres" title="Postgres">&nbsp;
+    <img src="https://medeiros.it/images/skills/redis.svg" width="44" height="44" alt="Redis" title="Redis">&nbsp;
+    <img src="https://medeiros.it/images/skills/spark.svg" width="54" height="54" alt="Apache Spark" title="Apache Spark">&nbsp;
+    <img src="https://medeiros.it/images/skills/kafka.svg" width="44" height="44" alt="Apache Kafka" title="Apache Kafka">&nbsp;
+    <img src="https://medeiros.it/images/skills/pytorch.svg" width="44" height="44" alt="PyTorch" title="PyTorch">&nbsp;
+    <img src="https://medeiros.it/images/skills/scikit-learn.svg" width="44" height="44" alt="scikit-learn" title="scikit-learn">&nbsp;
+    <img src="https://medeiros.it/images/skills/langchain.svg" width="44" height="44" alt="LangChain" title="LangChain">&nbsp;
+    <img src="https://medeiros.it/images/skills/bedrock.svg" width="44" height="44" alt="Bedrock" title="Bedrock">&nbsp;
+    <img src="https://medeiros.it/images/skills/fastmcp.svg" width="44" height="44" alt="FastMCP" title="FastMCP">&nbsp;
+    <img src="https://medeiros.it/images/skills/pinecone.svg" width="44" height="44" alt="Pinecone" title="Pinecone">&nbsp;
+    <img src="https://medeiros.it/images/skills/pandas.svg" width="44" height="44" alt="Pandas" title="Pandas">&nbsp;
+    <img src="https://medeiros.it/images/skills/duckdb.svg" width="44" height="44" alt="DuckDB" title="DuckDB">&nbsp;
     <h3><code>Cloud & Tools</code></h3>
-    <img src="https://medeiros.it/images/skills/aws.svg" height="44" alt="AWS" title="AWS">&nbsp;
-    <img src="https://medeiros.it/images/skills/gcp.svg" height="44" alt="Google Cloud" title="Google Cloud">&nbsp;
-    <img src="https://medeiros.it/images/skills/docker.svg" height="44" alt="Docker" title="Docker">&nbsp;
-    <img src="https://medeiros.it/images/skills/kubernetes.svg" height="44" alt="Kubernetes" title="Kubernetes">&nbsp;
-    <img src="https://medeiros.it/images/skills/terraform.svg" height="44" alt="Terraform" title="Terraform">&nbsp;
-    <img src="https://medeiros.it/images/skills/cloudformation.svg" height="44" alt="CloudFormation" title="CloudFormation">&nbsp;
-    <img src="https://medeiros.it/images/skills/kafka.svg" height="44" alt="Apache Kafka" title="Apache Kafka">&nbsp;
-    <img src="https://medeiros.it/images/skills/nginx.svg" height="44" alt="nginx" title="nginx">&nbsp;
-    <img src="https://medeiros.it/images/skills/jenkins.svg" height="44" alt="Jenkins" title="Jenkins">
+    <img src="https://medeiros.it/images/skills/aws.svg" width="44" height="44" alt="AWS" title="AWS">&nbsp;
+    <img src="https://medeiros.it/images/skills/gcp.svg" width="44" height="44" alt="Google Cloud" title="Google Cloud">&nbsp;
+    <img src="https://medeiros.it/images/skills/kubernetes.svg" width="44" height="44" alt="Kubernetes" title="Kubernetes">&nbsp;
+    <img src="https://medeiros.it/images/skills/terraform.svg" width="44" height="44" alt="Terraform" title="Terraform">&nbsp;
+    <img src="https://medeiros.it/images/skills/cloudformation.svg" width="44" height="44" alt="CloudFormation" title="CloudFormation">&nbsp;
+    <img src="https://medeiros.it/images/skills/jenkins.svg" width="44" height="44" alt="Jenkins" title="Jenkins">&nbsp;
+    <img src="https://medeiros.it/images/skills/nginx.svg" width="44" height="44" alt="nginx" title="nginx">&nbsp;
 </div>
 <br>
 <div align="center">
